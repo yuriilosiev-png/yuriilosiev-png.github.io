@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoundTrack — Boxing Round Timer for Android (free, no ads)</title>
+<meta name="description" content="RoundTrack is a free boxing round timer for Android: rounds, rest, warm-up, 1–99 cycles, a gong you hear through music and headphones, and it keeps running with the screen off. No ads, no sign-up.">
+<link rel="canonical" href="https://yuriilosiev-png.github.io/roundtrack/">
+<link rel="alternate" hreflang="en" href="https://yuriilosiev-png.github.io/roundtrack/">
+<link rel="alternate" hreflang="ru" href="https://yuriilosiev-png.github.io/roundtrack/ru/">
+<link rel="alternate" hreflang="x-default" href="https://yuriilosiev-png.github.io/roundtrack/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RoundTrack — Boxing Round Timer for Android (free, no ads)">
+<meta property="og:description" content="RoundTrack is a free boxing round timer for Android: rounds, rest, warm-up, 1–99 cycles, a gong you hear through music and headphones, and it keeps running with the screen off. No ads, no sign-up.">
+<meta property="og:url" content="https://yuriilosiev-png.github.io/roundtrack/">
+<meta property="og:image" content="https://yuriilosiev-png.github.io/assets/roundtrack-hero.jpg">
+<meta name="theme-color" content="#050807">
+<link rel="icon" href="/assets/roundtrack-icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RoundTrack", "operatingSystem": "Android", "applicationCategory": "SportsApplication", "description": "RoundTrack is a free boxing round timer for Android: rounds, rest, warm-up, 1–99 cycles, a gong you hear through music and headphones, and it keeps running with the screen off. No ads, no sign-up.", "url": "https://yuriilosiev-png.github.io/roundtrack/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=en", "installUrl": "https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=en", "image": "https://yuriilosiev-png.github.io/assets/roundtrack-icon.png", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Yurii Losev"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the boxing timer work with the screen off?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. RoundTrack runs as a foreground service: the timer keeps counting and the gong sounds on time with the screen locked or the phone in your pocket."}}, {"@type": "Question", "name": "Can I hear the bell over my music?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. While a signal plays, your music is lowered automatically, and signals work in wired and Bluetooth headphones. Signal volume is set separately from the system volume."}}, {"@type": "Question", "name": "Can I use my own sounds?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each phase can use a built-in gong, whistle or bell, or your own audio file from downloads, a music player, Google Drive or a messenger."}}, {"@type": "Question", "name": "Is it free? Are there ads?", "acceptedAnswer": {"@type": "Answer", "text": "RoundTrack is free, has no ads and needs no account. It also works without internet."}}, {"@type": "Question", "name": "Is it only for boxing?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a general round and interval timer: MMA, Muay Thai, wrestling, Tabata, HIIT, circuit training, jump rope — anything with rounds and rest."}}]}]</script>
+<style>
+:root{--bg:#050807;--surface:#0c1411;--line:#1c2b24;--ink:#e9f5ee;--muted:#8fa89b;--accent:#2bf07a;--accent-ink:#04140b;--glow:rgba(43,240,122,.35)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand img{width:36px;height:36px;border-radius:9px}
+.lang{font-size:15px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.hero{padding:24px 0 36px;text-align:center}
+.hero-img{display:block;width:100%;height:auto;border-radius:18px;margin:0 auto 26px;box-shadow:0 0 60px var(--glow)}
+.app-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px var(--glow);margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 auto 16px;max-width:820px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:19px;max-width:700px;margin:0 auto 26px}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:18px;padding:15px 30px;border-radius:14px;text-decoration:none;box-shadow:0 8px 30px var(--glow)}
+.cta:hover{filter:brightness(1.08)}
+.meta{color:var(--muted);font-size:14px;margin-top:12px}
+h2{font-size:28px;margin:54px 0 18px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 8px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0 0 12px;color:var(--muted)}
+.helpers{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:6px 0 4px}
+.helpers figure{margin:0;text-align:center}.helpers img{width:120px;height:auto}
+.helpers figcaption{font-size:14px;color:var(--muted);font-weight:600}
+.for{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--muted);margin:0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:650}details p{margin:10px 0 2px;color:var(--muted)}
+.bottom-cta{text-align:center;margin:44px 0 10px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 40px;color:var(--muted);font-size:15px}
+footer a{color:var(--muted)}.other{display:flex;align-items:center;gap:12px;margin:8px 0 18px;text-decoration:none;color:var(--ink)!important;font-weight:600}
+.other img{width:44px;height:44px;border-radius:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="https://yuriilosiev-png.github.io/roundtrack/"><img src="/assets/roundtrack-icon.png" alt="" width="36" height="36">RoundTrack</a>
+  <a class="lang" href="https://yuriilosiev-png.github.io/roundtrack/ru/" hreflang="ru">Русский</a>
+</header>
+<main>
+<section class="hero">
+  <img class="hero-img" src="/assets/roundtrack-hero.jpg" alt="" width="1024" height="396">
+  <h1>Boxing round timer that keeps going with the screen off</h1>
+  <p class="lead">RoundTrack is a free round timer for boxing, MMA, Muay Thai and any interval training — plus a stopwatch and a countdown. Put the phone in your pocket: the gong still fires on time.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=en">Get it on Google Play</a>
+  <div class="meta">Android · Free · No ads · No account</div>
+</section>
+
+<section><h2>What it does</h2><div class="grid">
+<div class="card"><h3>Rounds the way you train</h3><p>Any number of phases — round, rest, warm-up — with your own names. From 1 to 99 cycles and a countdown ring that shows the phase, the cycle and what comes next.</p></div>
+<div class="card"><h3>A gong you actually hear</h3><p>Each phase has its own sound: gong, whistle, bell or your own track. Music ducks while the signal plays, it works in wired and wireless headphones, and signal volume is separate from system volume.</p></div>
+<div class="card"><h3>Screen off, phone in the pocket</h3><p>The timer keeps counting with the screen locked or the phone face down. The current phase and time left are in the notification shade, and you can stop the workout from there.</p></div>
+<div class="card"><h3>10-second warning</h3><p>A warning signal 10 seconds before the round ends, so you know when to push.</p></div>
+<div class="card"><h3>Stopwatch and countdown</h3><p>A stopwatch with hundredths of a second, and a countdown from seconds to years — to a fight, a weigh-in or any date. It runs on the system clock and survives a reboot.</p></div>
+<div class="card"><h3>No ads, no account</h3><p>Works offline. No sign-up, no ads. Settings are remembered — set them once.</p></div>
+</div></section>
+<section><h2>Who it is for</h2><p class="for">Boxing, kickboxing, Muay Thai, MMA, wrestling, BJJ, CrossFit, Tabata, HIIT, circuit training, heavy bag and pad work, jump rope and sparring — at the gym or at home.</p></section>
+<section><h2>Questions</h2>
+<details><summary>Does the boxing timer work with the screen off?</summary><p>Yes. RoundTrack runs as a foreground service: the timer keeps counting and the gong sounds on time with the screen locked or the phone in your pocket.</p></details>
+<details><summary>Can I hear the bell over my music?</summary><p>Yes. While a signal plays, your music is lowered automatically, and signals work in wired and Bluetooth headphones. Signal volume is set separately from the system volume.</p></details>
+<details><summary>Can I use my own sounds?</summary><p>Yes. Each phase can use a built-in gong, whistle or bell, or your own audio file from downloads, a music player, Google Drive or a messenger.</p></details>
+<details><summary>Is it free? Are there ads?</summary><p>RoundTrack is free, has no ads and needs no account. It also works without internet.</p></details>
+<details><summary>Is it only for boxing?</summary><p>No. It is a general round and interval timer: MMA, Muay Thai, wrestling, Tabata, HIIT, circuit training, jump rope — anything with rounds and rest.</p></details>
+</section>
+<div class="bottom-cta"><a class="cta" href="https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=en">Get it on Google Play</a></div>
+</main>
+<footer>
+  <div>Also by this developer:</div>
+  <a class="other" href="https://yuriilosiev-png.github.io/goal-planner/"><img src="/assets/planner-icon.png" alt="" width="44" height="44">Goal Planner &amp; Habit Tracker</a>
+  <div>Developer: Yurii Losev · <a href="https://yuriilosiev-png.github.io/stopwatch/privacy.html">Privacy policy and contact</a></div>
+</footer>
+</div>
+</body>
+</html>

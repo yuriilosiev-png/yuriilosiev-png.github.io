@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Раундтрек — таймер раундов для бокса на Android (бесплатно, без рекламы)</title>
+<meta name="description" content="Раундтрек — бесплатный таймер раундов для бокса на Android: раунды, отдых, разминка, 1–99 циклов, гонг слышно сквозь музыку и в наушниках, работает с выключенным экраном. Без рекламы и регистрации.">
+<link rel="canonical" href="https://yuriilosiev-png.github.io/roundtrack/ru/">
+<link rel="alternate" hreflang="ru" href="https://yuriilosiev-png.github.io/roundtrack/ru/">
+<link rel="alternate" hreflang="en" href="https://yuriilosiev-png.github.io/roundtrack/">
+<link rel="alternate" hreflang="x-default" href="https://yuriilosiev-png.github.io/roundtrack/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Раундтрек — таймер раундов для бокса на Android (бесплатно, без рекламы)">
+<meta property="og:description" content="Раундтрек — бесплатный таймер раундов для бокса на Android: раунды, отдых, разминка, 1–99 циклов, гонг слышно сквозь музыку и в наушниках, работает с выключенным экраном. Без рекламы и регистрации.">
+<meta property="og:url" content="https://yuriilosiev-png.github.io/roundtrack/ru/">
+<meta property="og:image" content="https://yuriilosiev-png.github.io/assets/roundtrack-hero.jpg">
+<meta name="theme-color" content="#050807">
+<link rel="icon" href="/assets/roundtrack-icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Раундтрек", "operatingSystem": "Android", "applicationCategory": "SportsApplication", "description": "Раундтрек — бесплатный таймер раундов для бокса на Android: раунды, отдых, разминка, 1–99 циклов, гонг слышно сквозь музыку и в наушниках, работает с выключенным экраном. Без рекламы и регистрации.", "url": "https://yuriilosiev-png.github.io/roundtrack/ru/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=ru", "installUrl": "https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=ru", "image": "https://yuriilosiev-png.github.io/assets/roundtrack-icon.png", "inLanguage": "ru", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Yurii Losev"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Таймер для бокса работает с выключенным экраном?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Раундтрек работает как фоновый сервис: отсчёт продолжается и гонг звучит вовремя, даже если экран заблокирован или телефон в кармане."}}, {"@type": "Question", "name": "Гонг слышно сквозь музыку?", "acceptedAnswer": {"@type": "Answer", "text": "Да. На время сигнала музыка автоматически приглушается, сигналы идут в проводные и Bluetooth-наушники. Громкость сигналов настраивается отдельно от системной."}}, {"@type": "Question", "name": "Можно поставить свои звуки?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Для каждой фазы — встроенный гонг, свисток или колокол либо свой аудиофайл из загрузок, плеера, Google Диска или мессенджера."}}, {"@type": "Question", "name": "Это бесплатно? Есть реклама?", "acceptedAnswer": {"@type": "Answer", "text": "Раундтрек бесплатный, без рекламы и без аккаунта. Работает и без интернета."}}, {"@type": "Question", "name": "Только для бокса?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это универсальный таймер раундов и интервалов: ММА, муай тай, борьба, табата, HIIT, круговые, скакалка — всё, где есть раунды и отдых."}}]}]</script>
+<style>
+:root{--bg:#050807;--surface:#0c1411;--line:#1c2b24;--ink:#e9f5ee;--muted:#8fa89b;--accent:#2bf07a;--accent-ink:#04140b;--glow:rgba(43,240,122,.35)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand img{width:36px;height:36px;border-radius:9px}
+.lang{font-size:15px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.hero{padding:24px 0 36px;text-align:center}
+.hero-img{display:block;width:100%;height:auto;border-radius:18px;margin:0 auto 26px;box-shadow:0 0 60px var(--glow)}
+.app-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px var(--glow);margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 auto 16px;max-width:820px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:19px;max-width:700px;margin:0 auto 26px}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:18px;padding:15px 30px;border-radius:14px;text-decoration:none;box-shadow:0 8px 30px var(--glow)}
+.cta:hover{filter:brightness(1.08)}
+.meta{color:var(--muted);font-size:14px;margin-top:12px}
+h2{font-size:28px;margin:54px 0 18px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 8px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0 0 12px;color:var(--muted)}
+.helpers{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:6px 0 4px}
+.helpers figure{margin:0;text-align:center}.helpers img{width:120px;height:auto}
+.helpers figcaption{font-size:14px;color:var(--muted);font-weight:600}
+.for{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--muted);margin:0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:650}details p{margin:10px 0 2px;color:var(--muted)}
+.bottom-cta{text-align:center;margin:44px 0 10px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 40px;color:var(--muted);font-size:15px}
+footer a{color:var(--muted)}.other{display:flex;align-items:center;gap:12px;margin:8px 0 18px;text-decoration:none;color:var(--ink)!important;font-weight:600}
+.other img{width:44px;height:44px;border-radius:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="https://yuriilosiev-png.github.io/roundtrack/ru/"><img src="/assets/roundtrack-icon.png" alt="" width="36" height="36">Раундтрек</a>
+  <a class="lang" href="https://yuriilosiev-png.github.io/roundtrack/" hreflang="en">English</a>
+</header>
+<main>
+<section class="hero">
+  <img class="hero-img" src="/assets/roundtrack-hero.jpg" alt="" width="1024" height="396">
+  <h1>Таймер раундов для бокса, который работает с выключенным экраном</h1>
+  <p class="lead">Раундтрек — бесплатный таймер раундов для бокса, ММА, муай тай и любых интервальных тренировок, плюс секундомер и обратный отсчёт. Убери телефон в карман — гонг всё равно прозвучит вовремя.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=ru">Скачать в Google Play</a>
+  <div class="meta">Android · Бесплатно · Без рекламы · Без аккаунта</div>
+</section>
+
+<section><h2>Что умеет</h2><div class="grid">
+<div class="card"><h3>Раунды под твою тренировку</h3><p>Любое число фаз — раунд, отдых, разминка — со своими названиями. От 1 до 99 циклов и кольцо отсчёта: видно фазу, номер цикла и что будет дальше.</p></div>
+<div class="card"><h3>Гонг, который слышно</h3><p>Свой звук для каждой фазы: гонг, свисток, колокол или твой трек. Музыка приглушается на время сигнала, звук идёт в проводные и беспроводные наушники, громкость сигналов отдельная от системной.</p></div>
+<div class="card"><h3>Экран выключен, телефон в кармане</h3><p>Отсчёт продолжается на заблокированном экране и экраном вниз. Текущая фаза и оставшееся время — в шторке, остановить тренировку можно оттуда же.</p></div>
+<div class="card"><h3>Предупреждение за 10 секунд</h3><p>Сигнал за 10 секунд до конца раунда — понятно, когда добавить.</p></div>
+<div class="card"><h3>Секундомер и обратный отсчёт</h3><p>Секундомер с точностью до сотых и отсчёт от секунд до лет — до боя, до взвешивания, до любой даты. Идёт по системным часам и переживает перезагрузку.</p></div>
+<div class="card"><h3>Без рекламы и аккаунта</h3><p>Работает без интернета. Без регистрации и рекламы. Настройки сохраняются — выставил один раз.</p></div>
+</div></section>
+<section><h2>Кому подходит</h2><p class="for">Бокс, кикбоксинг, муай тай, ММА, борьба, BJJ, кроссфит, табата, HIIT, круговые тренировки, работа на мешке и лапах, скакалка и спарринг — в зале и дома.</p></section>
+<section><h2>Вопросы</h2>
+<details><summary>Таймер для бокса работает с выключенным экраном?</summary><p>Да. Раундтрек работает как фоновый сервис: отсчёт продолжается и гонг звучит вовремя, даже если экран заблокирован или телефон в кармане.</p></details>
+<details><summary>Гонг слышно сквозь музыку?</summary><p>Да. На время сигнала музыка автоматически приглушается, сигналы идут в проводные и Bluetooth-наушники. Громкость сигналов настраивается отдельно от системной.</p></details>
+<details><summary>Можно поставить свои звуки?</summary><p>Да. Для каждой фазы — встроенный гонг, свисток или колокол либо свой аудиофайл из загрузок, плеера, Google Диска или мессенджера.</p></details>
+<details><summary>Это бесплатно? Есть реклама?</summary><p>Раундтрек бесплатный, без рекламы и без аккаунта. Работает и без интернета.</p></details>
+<details><summary>Только для бокса?</summary><p>Нет. Это универсальный таймер раундов и интервалов: ММА, муай тай, борьба, табата, HIIT, круговые, скакалка — всё, где есть раунды и отдых.</p></details>
+</section>
+<div class="bottom-cta"><a class="cta" href="https://play.google.com/store/apps/details?id=com.yuriilosiev.stopwatch&hl=ru">Скачать в Google Play</a></div>
+</main>
+<footer>
+  <div>Ещё от этого разработчика:</div>
+  <a class="other" href="https://yuriilosiev-png.github.io/goal-planner/ru/"><img src="/assets/planner-icon.png" alt="" width="44" height="44">Планер целей и привычек</a>
+  <div>Разработчик: Yurii Losev · <a href="https://yuriilosiev-png.github.io/stopwatch/privacy.html">Политика конфиденциальности и контакты</a></div>
+</footer>
+</div>
+</body>
+</html>

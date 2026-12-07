@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Планер целей и привычек с AI-помощником — бесплатное приложение для Android</title>
+<meta name="description" content="Планер превращает цель в ежедневный план: персонаж-помощник задаёт вопросы, считает норму в день и напоминает. Задачи, привычки, награды, виджет «Сегодня». Бесплатно, без аккаунта, данные остаются на телефоне.">
+<link rel="canonical" href="https://yuriilosiev-png.github.io/goal-planner/ru/">
+<link rel="alternate" hreflang="ru" href="https://yuriilosiev-png.github.io/goal-planner/ru/">
+<link rel="alternate" hreflang="en" href="https://yuriilosiev-png.github.io/goal-planner/">
+<link rel="alternate" hreflang="x-default" href="https://yuriilosiev-png.github.io/goal-planner/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Планер целей и привычек с AI-помощником — бесплатное приложение для Android">
+<meta property="og:description" content="Планер превращает цель в ежедневный план: персонаж-помощник задаёт вопросы, считает норму в день и напоминает. Задачи, привычки, награды, виджет «Сегодня». Бесплатно, без аккаунта, данные остаются на телефоне.">
+<meta property="og:url" content="https://yuriilosiev-png.github.io/goal-planner/ru/">
+<meta property="og:image" content="https://yuriilosiev-png.github.io/assets/planner-icon.png">
+<meta name="theme-color" content="#fff7ef">
+<link rel="icon" href="/assets/planner-icon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Планер целей и привычек", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "description": "Планер превращает цель в ежедневный план: персонаж-помощник задаёт вопросы, считает норму в день и напоминает. Задачи, привычки, награды, виджет «Сегодня». Бесплатно, без аккаунта, данные остаются на телефоне.", "url": "https://yuriilosiev-png.github.io/goal-planner/ru/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.losev.planner&hl=ru", "installUrl": "https://play.google.com/store/apps/details?id=com.losev.planner&hl=ru", "image": "https://yuriilosiev-png.github.io/assets/planner-icon.png", "inLanguage": "ru", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Yurii Losev"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Планер бесплатный?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Бесплатный, без аккаунта и регистрации."}}, {"@type": "Question", "name": "Где хранятся мои данные?", "acceptedAnswer": {"@type": "Answer", "text": "Цели, задачи, события и история остаются на телефоне, у разработчика к ним доступа нет. Только если включить AI-разговор, сообщения помощнику и краткий список записей отправляются модели AI на серверы Cloudflare, чтобы получить ответ."}}, {"@type": "Question", "name": "Какой AI использует помощник?", "acceptedAnswer": {"@type": "Answer", "text": "Открытые модели в Cloudflare Workers AI (Llama, запасная — Qwen). AI необязателен: сценарный помощник работает без интернета и ничего никуда не отправляет."}}, {"@type": "Question", "name": "Напомнит, если я перестану заходить?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Если цели ещё нет — помощник напишет на следующий день и на третий; если перестал открывать приложение — через два и через пять дней. Отключается в настройках помощника."}}, {"@type": "Question", "name": "Какие языки поддерживаются?", "acceptedAnswer": {"@type": "Answer", "text": "Русский, английский, испанский, португальский, немецкий и французский."}}]}]</script>
+<style>
+:root{--bg:#fff7ef;--surface:#ffffff;--line:#f0dcc8;--ink:#2a1a10;--muted:#7a6253;--accent:#e8641c;--accent-ink:#ffffff;--glow:rgba(232,100,28,.25)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand img{width:36px;height:36px;border-radius:9px}
+.lang{font-size:15px;text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.hero{padding:24px 0 36px;text-align:center}
+.hero-img{display:block;width:100%;height:auto;border-radius:18px;margin:0 auto 26px;box-shadow:0 0 60px var(--glow)}
+.app-icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 40px var(--glow);margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 auto 16px;max-width:820px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:19px;max-width:700px;margin:0 auto 26px}
+.cta{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:18px;padding:15px 30px;border-radius:14px;text-decoration:none;box-shadow:0 8px 30px var(--glow)}
+.cta:hover{filter:brightness(1.08)}
+.meta{color:var(--muted);font-size:14px;margin-top:12px}
+h2{font-size:28px;margin:54px 0 18px;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 20px 8px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0 0 12px;color:var(--muted)}
+.helpers{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:6px 0 4px}
+.helpers figure{margin:0;text-align:center}.helpers img{width:120px;height:auto}
+.helpers figcaption{font-size:14px;color:var(--muted);font-weight:600}
+.for{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--muted);margin:0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:650}details p{margin:10px 0 2px;color:var(--muted)}
+.bottom-cta{text-align:center;margin:44px 0 10px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0 40px;color:var(--muted);font-size:15px}
+footer a{color:var(--muted)}.other{display:flex;align-items:center;gap:12px;margin:8px 0 18px;text-decoration:none;color:var(--ink)!important;font-weight:600}
+.other img{width:44px;height:44px;border-radius:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="https://yuriilosiev-png.github.io/goal-planner/ru/"><img src="/assets/planner-icon.png" alt="" width="36" height="36">Планер целей и привычек</a>
+  <a class="lang" href="https://yuriilosiev-png.github.io/goal-planner/" hreflang="en">English</a>
+</header>
+<main>
+<section class="hero">
+  <img class="app-icon" src="/assets/planner-icon.png" alt="" width="112" height="112">
+  <h1>Планер целей с помощником, который не даст бросить</h1>
+  <p class="lead">Планер превращает «когда-нибудь» в план на каждый день. Выбери помощника — строгого тренера, вежливую ассистентку, спокойного гуру или весёлого джина, — ответь на семь вопросов и получи цель с нормой в день, задачами и напоминаниями.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.losev.planner&hl=ru">Скачать в Google Play</a>
+  <div class="meta">Android · Бесплатно · Без аккаунта · 6 языков</div>
+</section>
+<div class="helpers"><figure><img src="/assets/coach-hello.webp" alt="Тренер Макс" width="120" height="250" loading="lazy"><figcaption>Тренер Макс</figcaption></figure><figure><img src="/assets/nadia-hello.webp" alt="Надежда" width="120" height="250" loading="lazy"><figcaption>Надежда</figcaption></figure><figure><img src="/assets/guru-hello.webp" alt="Гуру" width="120" height="250" loading="lazy"><figcaption>Гуру</figcaption></figure><figure><img src="/assets/genie-hello.webp" alt="Джин" width="120" height="250" loading="lazy"><figcaption>Джин</figcaption></figure></div>
+<section><h2>Что умеет</h2><div class="grid">
+<div class="card"><h3>Цель за две минуты</h3><p>Помощник спросит, чего хочешь, зачем это тебе, как измерять, к какому сроку, в какие дни, что обычно мешает и что сделаешь тогда, — и соберёт план с нормой в день.</p></div>
+<div class="card"><h3>Четыре помощника, четыре характера</h3><p>Тренер Макс строгий, ассистентка Надежда вежливая и точная, Гуру спокойный, Джин шутит. Хвалят за хорошие дни, подталкивают после пропусков и пишут, если ты пропал.</p></div>
+<div class="card"><h3>AI-разговор — по желанию</h3><p>Говори с помощником своими словами: он добавит событие, перенесёт задачу, поменяет срок — только после твоего «Выполнить». Не хочешь AI — сценарный режим работает целиком на телефоне.</p></div>
+<div class="card"><h3>Задачи, привычки и недельные серии</h3><p>Задачи и чек-листы на каждый день из твоих целей, календарь, недельные серии, которые прощают один срыв, и график дисциплины по истории.</p></div>
+<div class="card"><h3>Баллы и свои награды</h3><p>За каждое выполненное дело — баллы, а тратишь их на награды, которые придумал сам.</p></div>
+<div class="card"><h3>Быстро на телефоне</h3><p>Виджет «Сегодня» на главном экране, отметка задач прямо из шторки, голосовой ввод в любом поле, резервная копия и восстановление.</p></div>
+</div></section>
+<section><h2>Кому подходит</h2><p class="for">Тем, кто ставит цели и бросает через неделю: спорт, язык, чтение, накопления, свои проекты. Если не хватает человека, который проверит, похвалит и немного поругает, — это и есть помощник.</p></section>
+<section><h2>Вопросы</h2>
+<details><summary>Планер бесплатный?</summary><p>Да. Бесплатный, без аккаунта и регистрации.</p></details>
+<details><summary>Где хранятся мои данные?</summary><p>Цели, задачи, события и история остаются на телефоне, у разработчика к ним доступа нет. Только если включить AI-разговор, сообщения помощнику и краткий список записей отправляются модели AI на серверы Cloudflare, чтобы получить ответ.</p></details>
+<details><summary>Какой AI использует помощник?</summary><p>Открытые модели в Cloudflare Workers AI (Llama, запасная — Qwen). AI необязателен: сценарный помощник работает без интернета и ничего никуда не отправляет.</p></details>
+<details><summary>Напомнит, если я перестану заходить?</summary><p>Да. Если цели ещё нет — помощник напишет на следующий день и на третий; если перестал открывать приложение — через два и через пять дней. Отключается в настройках помощника.</p></details>
+<details><summary>Какие языки поддерживаются?</summary><p>Русский, английский, испанский, португальский, немецкий и французский.</p></details>
+</section>
+<div class="bottom-cta"><a class="cta" href="https://play.google.com/store/apps/details?id=com.losev.planner&hl=ru">Скачать в Google Play</a></div>
+</main>
+<footer>
+  <div>Ещё от этого разработчика:</div>
+  <a class="other" href="https://yuriilosiev-png.github.io/roundtrack/ru/"><img src="/assets/roundtrack-icon.png" alt="" width="44" height="44">Раундтрек</a>
+  <div>Разработчик: Yurii Losev · <a href="https://yuriilosiev-png.github.io/planner/privacy.html">Политика конфиденциальности и контакты</a></div>
+</footer>
+</div>
+</body>
+</html>
